@@ -1,0 +1,101 @@
+CustomerID,Age,Gender,Item Purchased,Category,Purchase Amount,Location,Size,Color,Season,Review Rating,Subscription Status,Shipping Type,Discount Applied,Promo Code Used,Previous Purchases,Payment Method,Frequency of Purchases
+1,24,Female,Shorts,Clothing,37,Bangalore,L,Gray,Fall,2.8,Yes,Next Day Air,No,No,41,PayPal,Bi-Weekly
+2,44,Male,Dress,Footwear,35,Mumbai,S,Black,Summer,3.9,No,Standard,Yes,Yes,30,PayPal,Quarterly
+3,43,Male,Shorts,Clothing,100,Mumbai,L,Blue,Spring,3.5,Yes,Standard,Yes,Yes,28,Credit Card,Quarterly
+4,43,Male,Shoes,Accessories,25,Delhi,S,Red,Fall,3.7,Yes,Express,No,Yes,40,Credit Card,Annually
+5,25,Male,Sneakers,Accessories,67,Hyderabad,S,Blue,Fall,3.2,Yes,Standard,No,No,17,Debit Card,Quarterly
+6,33,Female,Sweater,Clothing,62,Mumbai,S,Black,Summer,3.8,No,Free Shipping,Yes,Yes,45,Cash,Monthly
+7,55,Male,Sneakers,Clothing,11,Mumbai,S,Red,Summer,3.2,No,Free Shipping,No,Yes,31,Credit Card,Monthly
+8,19,Female,Dress,Clothing,86,Chennai,M,Black,Spring,4.4,No,Express,Yes,Yes,13,Credit Card,Bi-Weekly
+9,39,Female,Shirt,Accessories,67,Chennai,XL,Red,Fall,3.9,Yes,Free Shipping,No,No,37,PayPal,Annually
+10,46,Male,Dress,Clothing,42,Hyderabad,XL,Blue,Summer,5,No,Next Day Air,Yes,Yes,15,UPI,Annually
+11,34,Female,Sneakers,Clothing,39,Chennai,XL,Black,Summer,4.4,No,Standard,No,Yes,13,Cash,Monthly
+12,20,Female,Shirt,Clothing,68,Bangalore,XL,Red,Summer,4.6,Yes,Next Day Air,No,No,5,PayPal,Bi-Weekly
+13,40,Male,Jeans,Clothing,73,Mumbai,L,Green,Spring,4.5,Yes,Express,Yes,Yes,40,Debit Card,Quarterly
+14,20,Male,Handbag,Footwear,91,Hyderabad,S,Gray,Summer,3.9,No,Free Shipping,Yes,Yes,37,UPI,Weekly
+15,28,Male,Dress,Accessories,86,Hyderabad,M,Blue,Spring,2.9,Yes,Standard,Yes,No,15,Debit Card,Bi-Weekly
+16,61,Female,Sneakers,Clothing,76,Hyderabad,L,Red,Fall,3.7,Yes,Standard,No,No,6,UPI,Quarterly
+17,42,Male,Handbag,Footwear,100,Chennai,XL,Blue,Summer,2.7,No,Free Shipping,Yes,Yes,48,Cash,Bi-Weekly
+18,50,Female,Shorts,Accessories,12,Hyderabad,XL,Gray,Summer,4.2,Yes,Express,Yes,No,14,UPI,Annually
+19,59,Male,Jeans,Clothing,26,Bangalore,L,Blue,Summer,4.7,No,Express,Yes,Yes,50,Debit Card,Quarterly
+20,28,Female,Jeans,Accessories,93,Hyderabad,M,Blue,Spring,4.3,Yes,Free Shipping,Yes,No,32,PayPal,Weekly
+21,61,Female,Sweater,Clothing,73,Mumbai,M,Gray,Fall,3,Yes,Standard,Yes,Yes,38,Debit Card,Bi-Weekly
+22,51,Male,Handbag,Footwear,62,Mumbai,L,Blue,Winter,3.3,No,Standard,Yes,Yes,33,Credit Card,Annually
+23,60,Female,Jeans,Accessories,79,Bangalore,L,Red,Winter,4.9,No,Free Shipping,Yes,Yes,10,Cash,Annually
+24,56,Female,Sneakers,Footwear,13,Chennai,L,Black,Winter,2.9,No,Free Shipping,No,No,22,Credit Card,Monthly
+25,39,Female,Sneakers,Clothing,63,Delhi,M,Blue,Winter,2.6,Yes,Express,Yes,No,25,PayPal,Quarterly
+26,31,Female,Shirt,Footwear,60,Bangalore,M,Red,Fall,4.9,Yes,Standard,Yes,Yes,31,Cash,Quarterly
+27,27,Male,Shoes,Accessories,64,Delhi,L,Green,Fall,4.1,No,Free Shipping,Yes,Yes,10,Debit Card,Quarterly
+28,52,Female,Handbag,Clothing,60,Chennai,L,Black,Summer,4.4,No,Standard,Yes,No,30,UPI,Bi-Weekly
+29,54,Male,Handbag,Footwear,30,Mumbai,L,Black,Fall,2.8,No,Standard,No,Yes,14,Debit Card,Quarterly
+30,53,Male,Sweater,Clothing,32,Delhi,XL,Black,Spring,4.9,Yes,Free Shipping,Yes,No,2,Credit Card,Monthly
+31,55,Female,Sweater,Accessories,100,Hyderabad,S,Red,Spring,3.5,No,Express,Yes,No,31,PayPal,Monthly
+32,21,Female,Shorts,Clothing,42,Mumbai,S,Gray,Fall,3.6,Yes,Standard,No,No,41,Debit Card,Bi-Weekly
+33,42,Female,Handbag,Accessories,42,Hyderabad,L,Black,Winter,3.3,Yes,Next Day Air,No,No,19,Cash,Quarterly
+34,49,Male,Dress,Clothing,89,Hyderabad,L,Red,Fall,2.7,Yes,Express,Yes,No,49,Debit Card,Bi-Weekly
+35,42,Male,Sweater,Accessories,82,Mumbai,L,Gray,Fall,3.6,No,Standard,No,No,45,PayPal,Monthly
+36,55,Female,Shoes,Footwear,70,Mumbai,S,Blue,Summer,4.9,No,Next Day Air,Yes,No,7,Cash,Bi-Weekly
+37,65,Female,Sneakers,Clothing,61,Mumbai,XL,Green,Summer,3.7,Yes,Express,No,Yes,24,PayPal,Quarterly
+38,38,Male,Jeans,Accessories,64,Hyderabad,M,Green,Fall,3.1,No,Free Shipping,Yes,No,3,PayPal,Monthly
+39,54,Male,Dress,Accessories,10,Hyderabad,XL,Gray,Spring,4.7,Yes,Express,Yes,No,13,Cash,Monthly
+40,38,Female,Dress,Clothing,83,Bangalore,L,Red,Summer,4.4,No,Standard,No,Yes,27,Cash,Quarterly
+41,45,Female,Shoes,Clothing,33,Hyderabad,M,Gray,Winter,4.5,Yes,Free Shipping,Yes,Yes,1,Cash,Bi-Weekly
+42,56,Male,Sneakers,Accessories,28,Delhi,XL,Black,Summer,3.3,Yes,Express,No,Yes,24,PayPal,Annually
+43,59,Female,Shorts,Clothing,72,Chennai,XL,Blue,Winter,4.1,Yes,Free Shipping,Yes,No,42,PayPal,Monthly
+44,59,Male,Shirt,Footwear,10,Mumbai,S,Green,Spring,3.9,No,Free Shipping,No,Yes,47,Debit Card,Quarterly
+45,52,Male,Handbag,Footwear,22,Bangalore,L,Blue,Summer,2.8,No,Standard,No,No,7,PayPal,Quarterly
+46,25,Male,Shoes,Clothing,91,Hyderabad,M,Green,Spring,4.3,Yes,Express,No,Yes,27,Cash,Quarterly
+47,61,Female,Shorts,Accessories,36,Delhi,L,Gray,Summer,3,Yes,Next Day Air,Yes,Yes,36,UPI,Quarterly
+48,32,Male,Shorts,Footwear,21,Bangalore,XL,Blue,Summer,3.2,Yes,Free Shipping,No,No,45,UPI,Annually
+49,55,Female,Dress,Footwear,22,Hyderabad,M,Gray,Winter,3.4,No,Standard,No,Yes,42,Cash,Monthly
+50,51,Female,Dress,Clothing,90,Chennai,M,Red,Fall,3.6,Yes,Express,No,No,25,PayPal,Quarterly
+51,63,Female,Shorts,Accessories,72,Hyderabad,L,Blue,Fall,4.8,No,Next Day Air,No,Yes,20,Credit Card,Weekly
+52,62,Female,Sneakers,Footwear,57,Bangalore,S,Gray,Summer,2.6,No,Express,Yes,No,44,Cash,Weekly
+53,57,Female,Handbag,Clothing,64,Mumbai,M,Black,Fall,4.8,No,Free Shipping,No,Yes,21,Cash,Weekly
+54,26,Female,Dress,Footwear,14,Chennai,XL,Red,Spring,4.4,Yes,Free Shipping,No,Yes,45,UPI,Annually
+55,52,Female,Sweater,Accessories,61,Delhi,M,Green,Spring,5,Yes,Express,Yes,Yes,16,Debit Card,Weekly
+56,23,Male,Shirt,Footwear,32,Hyderabad,XL,Green,Fall,2.6,Yes,Free Shipping,Yes,Yes,26,UPI,Bi-Weekly
+57,44,Male,Dress,Footwear,34,Mumbai,XL,Red,Summer,4.1,Yes,Free Shipping,No,No,32,Cash,Annually
+58,42,Female,Dress,Accessories,62,Bangalore,M,Red,Winter,3.9,No,Express,No,No,42,Credit Card,Weekly
+59,22,Male,Shorts,Clothing,61,Bangalore,S,Blue,Fall,4.5,Yes,Next Day Air,No,No,30,UPI,Quarterly
+60,47,Male,Sweater,Footwear,97,Bangalore,XL,Green,Fall,3.4,No,Standard,No,Yes,1,PayPal,Monthly
+61,22,Female,Jeans,Accessories,99,Hyderabad,S,Black,Spring,3.3,No,Express,No,Yes,22,UPI,Monthly
+62,57,Female,Handbag,Clothing,60,Bangalore,S,Black,Winter,5,Yes,Standard,No,No,45,Cash,Quarterly
+63,30,Male,Jeans,Clothing,98,Chennai,M,Gray,Summer,4.6,Yes,Next Day Air,No,No,48,UPI,Annually
+64,62,Female,Handbag,Accessories,29,Delhi,M,Green,Spring,3.4,No,Standard,No,Yes,50,PayPal,Bi-Weekly
+65,54,Female,Handbag,Clothing,24,Mumbai,L,Gray,Spring,2.8,No,Standard,No,No,40,Credit Card,Weekly
+66,61,Female,Shirt,Clothing,42,Mumbai,M,Green,Winter,3.6,No,Free Shipping,Yes,Yes,16,Cash,Weekly
+67,24,Female,Handbag,Footwear,95,Bangalore,M,Red,Winter,3.3,No,Standard,No,Yes,17,Debit Card,Monthly
+68,20,Female,Jeans,Accessories,75,Bangalore,XL,Green,Summer,3.4,Yes,Next Day Air,No,No,30,Debit Card,Bi-Weekly
+69,39,Male,Shirt,Clothing,33,Chennai,M,Black,Spring,2.7,No,Free Shipping,No,Yes,44,Debit Card,Quarterly
+70,20,Male,Shirt,Footwear,81,Mumbai,M,Red,Spring,3.5,No,Next Day Air,Yes,No,38,PayPal,Quarterly
+71,64,Male,Sweater,Clothing,56,Mumbai,XL,Red,Winter,3.5,Yes,Next Day Air,Yes,No,21,Debit Card,Quarterly
+72,40,Male,Shoes,Clothing,12,Hyderabad,M,Blue,Winter,2.6,No,Free Shipping,Yes,Yes,42,Debit Card,Weekly
+73,57,Female,Handbag,Footwear,62,Delhi,M,Black,Spring,2.6,Yes,Free Shipping,Yes,Yes,24,Cash,Monthly
+74,39,Female,Shirt,Clothing,21,Chennai,XL,Red,Fall,2.8,Yes,Free Shipping,No,No,48,UPI,Monthly
+75,57,Male,Shoes,Footwear,98,Hyderabad,XL,Black,Spring,3.3,Yes,Express,No,Yes,33,Debit Card,Weekly
+76,55,Female,Handbag,Accessories,75,Delhi,XL,Green,Spring,2.8,No,Standard,Yes,No,42,UPI,Monthly
+77,46,Male,Shorts,Clothing,73,Hyderabad,S,Blue,Spring,2.6,Yes,Express,No,Yes,48,PayPal,Monthly
+78,47,Female,Jeans,Accessories,49,Mumbai,M,Green,Fall,4,Yes,Express,No,Yes,5,Credit Card,Monthly
+79,34,Male,Sweater,Clothing,58,Hyderabad,S,Blue,Fall,4.9,No,Free Shipping,Yes,No,29,Debit Card,Annually
+80,22,Male,Handbag,Clothing,82,Chennai,L,Black,Summer,3.6,No,Free Shipping,No,No,12,Debit Card,Quarterly
+81,57,Female,Sweater,Footwear,98,Bangalore,L,Red,Summer,3,No,Express,Yes,Yes,41,Debit Card,Weekly
+82,59,Female,Dress,Clothing,21,Mumbai,XL,Gray,Summer,2.7,Yes,Standard,No,Yes,20,UPI,Bi-Weekly
+83,54,Female,Shorts,Clothing,26,Bangalore,M,Red,Winter,2.8,Yes,Express,Yes,Yes,18,PayPal,Bi-Weekly
+84,47,Male,Sneakers,Footwear,87,Hyderabad,S,Black,Winter,3.4,No,Standard,Yes,Yes,33,Credit Card,Weekly
+85,21,Male,Jeans,Clothing,64,Hyderabad,XL,Blue,Winter,4.2,Yes,Standard,Yes,No,46,UPI,Quarterly
+86,30,Male,Sweater,Clothing,18,Delhi,XL,Green,Spring,3.9,Yes,Express,Yes,No,43,UPI,Annually
+87,26,Female,Sweater,Accessories,48,Delhi,S,Green,Spring,4.1,No,Next Day Air,No,Yes,13,Debit Card,Quarterly
+88,51,Male,Sweater,Clothing,83,Delhi,S,Gray,Fall,3.3,Yes,Standard,No,Yes,39,Credit Card,Weekly
+89,35,Female,Jeans,Footwear,76,Chennai,L,Red,Winter,4.3,No,Free Shipping,No,No,30,Debit Card,Annually
+90,36,Female,Shorts,Clothing,64,Chennai,M,Red,Spring,4.8,Yes,Express,No,No,17,PayPal,Bi-Weekly
+91,46,Female,Handbag,Clothing,35,Mumbai,M,Red,Fall,3.9,Yes,Express,No,Yes,9,Credit Card,Monthly
+92,46,Female,Shirt,Accessories,36,Delhi,S,Green,Summer,3.9,Yes,Standard,Yes,No,13,Credit Card,Annually
+93,42,Female,Dress,Accessories,32,Chennai,L,Blue,Spring,3.8,No,Free Shipping,No,Yes,38,Cash,Annually
+94,65,Female,Shorts,Clothing,98,Chennai,M,Green,Spring,4.7,Yes,Standard,No,Yes,36,Cash,Weekly
+95,21,Male,Handbag,Clothing,58,Bangalore,L,Blue,Winter,2.7,Yes,Next Day Air,No,Yes,26,Debit Card,Weekly
+96,47,Female,Handbag,Accessories,59,Delhi,M,Black,Summer,3.5,Yes,Express,Yes,Yes,34,UPI,Quarterly
+97,62,Male,Shoes,Clothing,59,Mumbai,M,Black,Winter,3,Yes,Standard,No,Yes,26,Cash,Weekly
+98,47,Female,Shirt,Accessories,37,Bangalore,S,Black,Fall,4.8,No,Express,No,No,4,UPI,Weekly
+99,65,Male,Sneakers,Clothing,64,Chennai,S,Gray,Summer,4.2,Yes,Standard,No,Yes,1,Debit Card,Bi-Weekly
+100,56,Female,Handbag,Footwear,86,Chennai,S,Red,Winter,4.3,No,Next Day Air,Yes,Yes,8,Credit Card,Bi-Weekly
